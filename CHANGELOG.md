@@ -3,6 +3,13 @@
 All notable changes to `@agreely/sdk` are documented here. This project adheres
 to [Semantic Versioning](https://semver.org/).
 
+## 0.8.1 - 2026-12-18
+
+### Changed
+
+- **The optional `undici` fallback requires 6.29.1 or later** (`^6.29.1`). It is
+  still imported only where no global `fetch` exists.
+
 ## 0.8.0 - 2026-10-30
 
 ### Added
