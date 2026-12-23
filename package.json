@@ -45,7 +45,7 @@
     "test:watch": "vitest"
   },
   "optionalDependencies": {
-    "undici": "^6.29.1"
+    "undici": "^6.29.2"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
